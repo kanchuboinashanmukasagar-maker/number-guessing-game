@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+            text-align:center;
+            width:350px;
+        }
+
+        input{
+            width:80%;
+            padding:10px;
+            margin:10px;
+        }
+
+        button{
+            padding:10px 20px;
+            background:green;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkgreen;
+        }
+
+        h2{
+            color:blue;
+        }
+
+        p{
+            font-size:18px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Guess the Number (1 - 100)</h2>
+
+    <form method="POST">
+
+        <label>Enter your guess:</label><br>
+
+        <input
+            type="number"
+            name="num"
+            min="1"
+            max="100"
+            required
+        >
+
+        <br>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <h3>{{ result }}</h3>
+
+    <p>Attempts Left: {{ attempts }}</p>
+
+</div>
+
+</body>
+</html>
